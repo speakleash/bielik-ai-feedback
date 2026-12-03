@@ -1,0 +1,62 @@
+name: Błąd
+description: Coś w czacie nie działa tak, jak powinno.
+labels: ["błąd", "do weryfikacji"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dziękujemy za zgłoszenie. Zgłoszenie jest publiczne: nie wklejaj danych osobowych ani treści prywatnych rozmów.
+  - type: textarea
+    id: opis
+    attributes:
+      label: Co się stało?
+      description: Opisz, co widzisz. Treść komunikatu o błędzie przepisz dokładnie.
+    validations:
+      required: true
+  - type: textarea
+    id: kroki
+    attributes:
+      label: Jak to powtórzyć?
+      placeholder: |
+        1. Wyślij wiadomość …
+        2. Kliknij …
+    validations:
+      required: true
+  - type: textarea
+    id: oczekiwane
+    attributes:
+      label: Co powinno się stać?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Wersja czatu
+      description: Ustawienia → O aplikacji
+      placeholder: np. 2.35
+  - type: dropdown
+    id: urzadzenie
+    attributes:
+      label: Urządzenie
+      multiple: true
+      options:
+        - Komputer
+        - Telefon
+        - Tablet
+  - type: input
+    id: przegladarka
+    attributes:
+      label: Przeglądarka i system
+      placeholder: np. Chrome na Windows, Safari na iPhonie
+  - type: input
+    id: jezyk
+    attributes:
+      label: Język interfejsu
+      placeholder: np. polski
+  - type: checkboxes
+    id: prywatnosc
+    attributes:
+      label: Prywatność
+      options:
+        - label: Zgłoszenie i zrzuty ekranu nie zawierają danych osobowych, haseł ani treści prywatnych rozmów.
+          required: true

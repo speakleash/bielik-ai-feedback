@@ -1,0 +1,36 @@
+name: Tłumaczenie
+description: Błąd lub lepsze sformułowanie w tłumaczeniu interfejsu (58 języków).
+labels: ["tłumaczenie", "do weryfikacji"]
+body:
+  - type: input
+    id: jezyk
+    attributes:
+      label: Język
+      placeholder: np. kaszubski, ukraiński, English
+    validations:
+      required: true
+  - type: input
+    id: miejsce
+    attributes:
+      label: Gdzie w interfejsie?
+      placeholder: np. Ustawienia → Wygląd, przycisk pod odpowiedzią
+    validations:
+      required: true
+  - type: textarea
+    id: obecny
+    attributes:
+      label: Obecny tekst
+    validations:
+      required: true
+  - type: textarea
+    id: proponowany
+    attributes:
+      label: Proponowany tekst
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Wersja czatu
+      description: Ustawienia → O aplikacji
+      placeholder: np. 2.35

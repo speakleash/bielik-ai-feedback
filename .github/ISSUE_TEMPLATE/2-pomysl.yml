@@ -1,0 +1,23 @@
+name: Pomysł
+description: Nowa funkcja albo zmiana w czacie.
+labels: ["pomysł", "do weryfikacji"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Jaki problem rozwiązuje?
+      description: Co dziś jest trudne, niewygodne albo niemożliwe?
+    validations:
+      required: true
+  - type: textarea
+    id: propozycja
+    attributes:
+      label: Jak to widzisz?
+      description: Opisz, jak miałoby działać. Szkic albo zrzut ekranu z innej aplikacji też pomoże.
+    validations:
+      required: true
+  - type: textarea
+    id: obejscie
+    attributes:
+      label: Jak radzisz sobie dziś?
+      description: Obejście, z którego korzystasz, jeśli jakieś jest.

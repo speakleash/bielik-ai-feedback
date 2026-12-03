@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Luka bezpieczeństwa
+    url: https://github.com/speakleash/bielik-ai-feedback/security/advisories/new
+    about: Zgłoś prywatnie. Nie opisuj luk w publicznych zgłoszeniach.
+  - name: Ocena odpowiedzi modelu
+    url: https://chat.bielik.ai
+    about: Pojedynczą odpowiedź oceń kciukiem pod nią w czacie.
