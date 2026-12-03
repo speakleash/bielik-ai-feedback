@@ -1,6 +1,6 @@
 # Bielik.AI — zgłoszenia
 
-[chat.bielik.ai](https://chat.bielik.ai) to czat z polskimi modelami językowymi Bielik, rozwijany przez społeczność [SpeakLeash](https://speakleash.org). W tym repozytorium zbieramy zgłoszenia błędów, pomysły i poprawki tłumaczeń. Kod czatu jest w osobnym repozytorium.
+W tym repozytorium zbieramy zgłoszenia błędów, pomysły i poprawki do wszystkich projektów Bielik.AI, rozwijanych przez społeczność [SpeakLeash](https://speakleash.org). Zaczynamy od czatu [chat.bielik.ai](https://chat.bielik.ai), czyli czatu z polskimi modelami językowymi Bielik. Kolejne projekty będziemy dodawać tutaj.
 
 ## Jak zgłosić
 
@@ -35,4 +35,4 @@ Zgłoszenie zamykamy, gdy poprawka działa już na chat.bielik.ai. W komentarzu 
 
 ## English
 
-This repository collects bug reports, ideas and translation fixes for [chat.bielik.ai](https://chat.bielik.ai). You can also report directly in the chat with the bug and light bulb buttons in the bottom-right corner. You can write in English. Please do not post personal data or private conversations. Report security vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
+This repository collects bug reports, ideas and fixes for all Bielik.AI projects. We start with the chat at [chat.bielik.ai](https://chat.bielik.ai). You can also report directly in the chat with the bug and light bulb buttons in the bottom-right corner. You can write in English. Please do not post personal data or private conversations. Report security vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
